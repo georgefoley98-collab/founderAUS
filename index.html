@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FDF9F2">
+
+  <title>The Anklet I Couldn't Find Anywhere — So I Made It | AMORA</title>
+  <meta name="description" content="At 47, I'd given up on finding an anklet that didn't tarnish or turn my skin green. So I built one. The personal story behind AMORA.">
+
+  <meta property="og:title" content="The Anklet I Couldn't Find Anywhere — So I Made It">
+  <meta property="og:description" content="At 47, I'd given up on finding an anklet that didn't tarnish or turn my skin green. So I built one.">
+  <meta property="og:image" content="./images/hero-jessica-anklet.jpg">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_GB">
+
+  <link rel="icon" type="image/png" href="./images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '973568998330268');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=973568998330268&ev=PageView&noscript=1"/></noscript>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 400; line-height: 1.7; color: #1C1A17; background: #FDF9F2;
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    }
+    :root {
+      --amora-dark: #1C1A17; --amora-cream: #FDF9F2; --amora-cream-warm: #F7F4EF;
+      --amora-cream-darker: #E8E0D2; --amora-gold: #B8975A; --amora-gold-dark: #9A7E47;
+      --amora-text: #3D3830; --amora-text-muted: #6B6258; --amora-border: #E8E0D2;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'DM Sans', -apple-system, sans-serif;
+      --container-narrow: 680px; --container-wide: 900px;
+    }
+    h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; color: var(--amora-dark); letter-spacing: -0.01em; }
+    .article-body p { font-family: var(--font-sans); font-weight: 400; font-size: 18px; line-height: 1.75; color: var(--amora-text); margin-bottom: 24px; }
+    .article-body p strong { font-weight: 600; color: var(--amora-dark); }
+    .article-body p em { font-family: var(--font-serif); font-style: italic; font-size: 20px; color: var(--amora-dark); }
+    .article-body ul { list-style: none; padding-left: 0; margin-bottom: 32px; }
+    .article-body ul li { font-family: var(--font-sans); font-size: 17px; line-height: 1.7; color: var(--amora-text); padding-left: 28px; position: relative; margin-bottom: 12px; }
+    .article-body ul li::before { content: "✦"; position: absolute; left: 0; color: var(--amora-gold); font-size: 14px; top: 3px; }
+    .brand-bar { background: var(--amora-cream); border-bottom: 1px solid var(--amora-border); padding: 18px 24px; text-align: center; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(10px); background: rgba(253, 249, 242, 0.95); }
+    .brand-bar__logo { font-family: var(--font-serif); font-size: 24px; font-weight: 600; letter-spacing: 0.25em; color: var(--amora-dark); text-decoration: none; }
+    .hero { padding: 60px 24px 40px; text-align: center; max-width: var(--container-narrow); margin: 0 auto; }
+    .hero__eyebrow { font-family: var(--font-sans); font-size: 11px; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--amora-gold); margin-bottom: 24px; }
+    .hero__headline { font-family: var(--font-serif); font-size: clamp(32px, 5vw, 48px); font-weight: 500; line-height: 1.2; color: var(--amora-dark); margin-bottom: 28px; letter-spacing: -0.015em; }
+    .hero__headline em { font-style: italic; color: var(--amora-gold); }
+    .hero__byline { font-family: var(--font-sans); font-size: 14px; color: var(--amora-text-muted); letter-spacing: 0.05em; display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .hero__byline-dot { width: 4px; height: 4px; background: var(--amora-gold); border-radius: 50%; display: inline-block; }
+    .hero-image-wrap { max-width: var(--container-wide); margin: 0 auto 60px; padding: 0 24px; }
+    .hero-image { width: 100%; aspect-ratio: 4/3; background: var(--amora-cream-warm); border-radius: 4px; overflow: hidden; position: relative; }
+    .hero-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .article-body { max-width: var(--container-narrow); margin: 0 auto; padding: 0 24px 40px; }
+    .article-body h2 { font-family: var(--font-serif); font-size: 28px; font-weight: 500; line-height: 1.3; margin-top: 56px; margin-bottom: 24px; color: var(--amora-dark); letter-spacing: -0.01em; }
+    .article-body > p:first-of-type { font-family: var(--font-serif); font-size: 28px; line-height: 1.4; color: var(--amora-dark); font-style: italic; font-weight: 400; text-align: center; margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid var(--amora-border); }
+    .article-body > p:first-of-type::before { content: "✦"; display: block; color: var(--amora-gold); font-size: 16px; margin-bottom: 16px; font-style: normal; }
+    .pull-quote { margin: 40px -24px; padding: 40px 24px; border-top: 1px solid var(--amora-border); border-bottom: 1px solid var(--amora-border); text-align: center; background: var(--amora-cream-warm); }
+    .pull-quote p { font-family: var(--font-serif); font-size: 24px; line-height: 1.4; font-style: italic; color: var(--amora-dark); max-width: 580px; margin: 0 auto; }
+    .pull-quote::before { content: "✦"; display: block; color: var(--amora-gold); font-size: 20px; margin-bottom: 16px; }
+    .article-image { margin: 48px -24px; width: calc(100% + 48px); aspect-ratio: 4/3; background: var(--amora-cream-warm); overflow: hidden; }
+    .article-image img { width: 100%; height: 100%; object-fit: cover; }
+    .testimonial-block { margin: 56px -8px; padding: 0; }
+    .testimonial-block__heading { text-align: center; font-family: var(--font-sans); font-size: 12px; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--amora-gold); margin-bottom: 32px; }
+    .testimonial { background: var(--amora-cream-warm); border: 1px solid var(--amora-border); border-radius: 4px; padding: 28px 24px; margin-bottom: 20px; }
+    .testimonial__stars { color: var(--amora-gold); font-size: 14px; letter-spacing: 2px; margin-bottom: 12px; }
+    .testimonial__quote { font-family: var(--font-serif); font-size: 20px; line-height: 1.5; color: var(--amora-dark); margin-bottom: 16px; font-style: italic; }
+    .testimonial__author { font-family: var(--font-sans); font-size: 13px; color: var(--amora-text-muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .testimonial__verified { color: var(--amora-gold); font-weight: 600; font-size: 12px; letter-spacing: 0.05em; }
+    .signature { margin: 56px 0 0; padding-top: 32px; border-top: 1px solid var(--amora-border); text-align: left; }
+    .signature__sign-off { font-family: var(--font-serif); font-size: 22px; font-style: italic; color: var(--amora-dark); margin-bottom: 8px; }
+    .signature__name { font-family: var(--font-sans); font-size: 14px; color: var(--amora-text-muted); letter-spacing: 0.05em; }
+    .cta-section { background: var(--amora-dark); color: var(--amora-cream); padding: 80px 24px; text-align: center; margin-top: 80px; }
+    .cta-section__inner { max-width: 600px; margin: 0 auto; }
+    .cta-section__eyebrow { font-family: var(--font-sans); font-size: 11px; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--amora-gold); margin-bottom: 20px; }
+    .cta-section__heading { font-family: var(--font-serif); font-size: clamp(28px, 4vw, 36px); font-weight: 500; line-height: 1.3; color: var(--amora-cream); margin-bottom: 16px; }
+    .cta-section__price { font-family: var(--font-serif); font-size: 48px; font-weight: 500; color: var(--amora-gold); margin: 24px 0 8px; letter-spacing: -0.01em; }
+    .cta-section__price-detail { font-family: var(--font-sans); font-size: 14px; color: rgba(253, 249, 242, 0.7); margin-bottom: 32px; }
+    .cta-button { display: inline-block; background: var(--amora-gold); color: var(--amora-dark); text-decoration: none; padding: 18px 48px; font-family: var(--font-sans); font-size: 15px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 2px; transition: all 0.3s ease; border: 2px solid var(--amora-gold); cursor: pointer; }
+    .cta-button:hover { background: transparent; color: var(--amora-gold); transform: translateY(-2px); }
+    .trust-signals { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 24px; max-width: 500px; margin: 40px auto 0; padding-top: 32px; border-top: 1px solid rgba(184, 151, 90, 0.3); }
+    .trust-signal { font-family: var(--font-sans); font-size: 13px; color: rgba(253, 249, 242, 0.85); display: flex; align-items: center; gap: 8px; text-align: left; }
+    .trust-signal::before { content: "✓"; color: var(--amora-gold); font-weight: 700; font-size: 14px; }
+    .footer { background: var(--amora-cream-warm); padding: 40px 24px; text-align: center; border-top: 1px solid var(--amora-border); }
+    .footer__logo { font-family: var(--font-serif); font-size: 20px; font-weight: 600; letter-spacing: 0.25em; color: var(--amora-dark); margin-bottom: 12px; }
+    .footer__tagline { font-family: var(--font-sans); font-size: 13px; color: var(--amora-text-muted); margin-bottom: 20px; }
+    .footer__rating { font-family: var(--font-sans); font-size: 14px; color: var(--amora-text); }
+    .footer__rating-stars { color: var(--amora-gold); letter-spacing: 2px; }
+    .sticky-cta { position: fixed; bottom: 0; left: 0; right: 0; background: var(--amora-dark); padding: 14px 16px; display: none; align-items: center; justify-content: space-between; gap: 12px; z-index: 1000; transform: translateY(100%); transition: transform 0.4s ease; box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15); }
+    .sticky-cta.visible { transform: translateY(0); }
+    .sticky-cta__text { font-family: var(--font-sans); font-size: 13px; color: var(--amora-cream); flex: 1; }
+    .sticky-cta__price { font-family: var(--font-serif); font-size: 22px; color: var(--amora-gold); font-weight: 500; }
+    .sticky-cta__button { background: var(--amora-gold); color: var(--amora-dark); text-decoration: none; padding: 12px 24px; font-family: var(--font-sans); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 2px; white-space: nowrap; }
+    @media (max-width: 768px) {
+      .hero { padding: 40px 24px 24px; }
+      .hero__headline { font-size: 28px; }
+      .article-body p { font-size: 17px; }
+      .article-body h2 { font-size: 24px; margin-top: 40px; }
+      .article-body > p:first-of-type { font-size: 22px; }
+      .pull-quote p { font-size: 20px; }
+      .testimonial__quote { font-size: 18px; }
+      .cta-section { padding: 56px 24px; }
+      .cta-section__price { font-size: 40px; }
+      .trust-signals { grid-template-columns: 1fr; text-align: left; }
+      .sticky-cta { display: flex; }
+      body { padding-bottom: 70px; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .hero__headline, .hero__byline, .hero__eyebrow { opacity: 0; animation: fadeUp 0.8s ease forwards; }
+      .hero__eyebrow { animation-delay: 0.1s; }
+      .hero__headline { animation-delay: 0.2s; }
+      .hero__byline { animation-delay: 0.4s; }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="brand-bar">
+    <a href="https://www.amorakeepsakes.com" class="brand-bar__logo">AMORA</a>
+  </header>
+
+  <section class="hero">
+    <p class="hero__eyebrow">A Personal Story</p>
+    <h1 class="hero__headline">The anklet I couldn't find anywhere — <em>so I made it myself.</em></h1>
+    <p class="hero__byline">
+      By Jessica, Co-Founder of AMORA
+      <span class="hero__byline-dot"></span>
+      6 min read
+    </p>
+  </section>
+
+  <div class="hero-image-wrap">
+    <div class="hero-image">
+      <img src="./images/hero-jessica-anklet.jpg" alt="Jessica wearing AMORA anklet">
+    </div>
+  </div>
+
+  <article class="article-body">
+
+    <p>This is the story of how I ended up starting a jewellery brand at 47.</p>
+
+    <p>I never intended to. I'm not a designer. I didn't grow up around the industry. I'd spent my career doing something completely unrelated.</p>
+
+    <p>But here we are. So let me tell you how it happened.</p>
+
+    <h2>A year I'd rather not remember</h2>
+
+    <p>The year before all this started was, frankly, a lot.</p>
+
+    <p>I'd taken on more at work than I should have. My mum had been ill and was recovering, but not as quickly as anyone hoped. My eldest had started university and the house felt different in a way that I couldn't quite name. I'd had a milestone birthday looming and was actively pretending I hadn't.</p>
+
+    <p>Somewhere in all of it, I'd stopped paying attention to myself.</p>
+
+    <p>Not in a dramatic way. I wasn't unhappy. I wasn't unwell. I was just... functional. Getting things done. The person other people relied on.</p>
+
+    <p>But my wardrobe had become a kind of uniform — black jeans, a clean enough top, whatever shoes were nearest the door. I'd stopped wearing the rings I used to love. I'd stopped buying anything for myself that wasn't essential.</p>
+
+    <p><strong>I'd become invisible to myself.</strong></p>
+
+    <div class="article-image">
+      <img src="./images/lifestyle-jessica-mirror.jpg" alt="Woman looking in mirror">
+    </div>
+
+    <h2>The conversation that started it all</h2>
+
+    <p>My sister Charlotte came down for my birthday weekend. We'd planned something low-key — pub lunch, walk on the Sunday, nothing fancy.</p>
+
+    <p>She brought me a small gift. A delicate anklet from one of those well-known shopping-centre jewellers. Gold-plated, pretty enough at first glance.</p>
+
+    <p>She said, <em>"I thought you'd like this. You used to wear things like this. What happened to that?"</em></p>
+
+    <p>I was annoyed at first. (You'll understand if you have a sister.)</p>
+
+    <p>Then I went to the bathroom and properly looked at myself in the mirror, and I realised: she was right.</p>
+
+    <p>I used to love the details. The little pieces of jewellery, the bits that made my outfits feel like mine. Not statement pieces — I was never that. But the small, quiet things that signalled "I noticed myself today."</p>
+
+    <p>I'd stopped noticing myself. And I hadn't even realised.</p>
+
+    <h2>The problem with the anklet</h2>
+
+    <p>I wore Charlotte's anklet for a week.</p>
+
+    <p>By day 10 it had started to tarnish. By the end of week two, the gold plating was visibly wearing off at the clasp. By day 18, it had left a faint green ring around my ankle.</p>
+
+    <p>I took it off and threw it in a drawer.</p>
+
+    <p>And it wasn't just that one. Over the following six months, I tried again. I bought another. And another. From the big chains. From small online brands. From a "premium" jeweller's that should have known better.</p>
+
+    <p>Every single one let me down:</p>
+
+    <ul>
+      <li>Turned my skin green within two weeks</li>
+      <li>Tarnished the moment it touched water</li>
+      <li>Snapped at the clasp on the first proper wear</li>
+      <li>Looked cheap in a way that felt embarrassing rather than charming</li>
+    </ul>
+
+    <p>One I threw in a hotel bin on the third day of a holiday because it had gone an unfortunate shade of green and I couldn't bear to look at it anymore.</p>
+
+    <p>It felt like the universe telling me: <em>this isn't for women like you anymore. Move on.</em></p>
+
+    <div class="article-image">
+      <img src="./images/gift-box-opening.jpg" alt="AMORA gift box">
+    </div>
+
+    <h2>The thing about getting older nobody warns you about</h2>
+
+    <p>Here's what nobody tells you about getting into your late 40s and 50s as a woman:</p>
+
+    <div class="pull-quote">
+      <p>It's not that you stop wanting to feel beautiful. It's that you stop letting yourself.</p>
+    </div>
+
+    <p>You start prioritising practicality. You start saying "I don't need that." You start convincing yourself that the things that used to bring you joy — a new shade of nail polish, a delicate chain at your wrist, a pair of earrings you actually liked — are frivolous, or too young, or not worth the money.</p>
+
+    <p>And then one day you look in the mirror and you don't recognise the woman looking back.</p>
+
+    <p>Not because you've changed in a way that's wrong. But because you've stopped showing up for yourself in the small ways that mattered.</p>
+
+    <p>Charlotte's anklet didn't fix that. But even when it failed me, it reminded me what I'd been missing.</p>
+
+    <div class="testimonial-block">
+      <p class="testimonial-block__heading">From an AMORA customer</p>
+      <div class="testimonial">
+        <div class="testimonial__stars">★ ★ ★ ★ ★</div>
+        <p class="testimonial__quote">"I've thrown away three cheap anklets in the last year — green skin, snapped chains, lost stones. This one has been on my ankle through showers, the sea at Byron Bay, the gym, and a holiday in Bali. Not a mark, not a scratch."</p>
+        <p class="testimonial__author">
+          <span>Sophie M.</span>
+          <span class="hero__byline-dot"></span>
+          <span class="testimonial__verified">✓ VERIFIED</span>
+          <span class="hero__byline-dot"></span>
+          <span>Cheshire, UK</span>
+        </p>
+      </div>
+    </div>
+
+    <h2>The conversation that changed everything</h2>
+
+    <p>About four months later, I had coffee with a friend who runs a small business.</p>
+
+    <p>I was venting. Telling her how mad it was that we'd all stopped buying ourselves nice everyday jewellery because every affordable option was rubbish — and the proper jewellery felt too precious to wear daily, so it stayed in a box.</p>
+
+    <p>I said something like: <em>"Someone needs to make jewellery for women like me. Real materials. Honest pricing. Something I could actually wear every day without worrying about it."</em></p>
+
+    <p>She looked at me and said, <em>"Why don't you do something about it?"</em></p>
+
+    <p>I laughed at first. Then I went home and couldn't stop thinking about it.</p>
+
+    <h2>How AMORA came to be</h2>
+
+    <p>I didn't have a fashion background. But I knew what the problem was, because I'd lived it.</p>
+
+    <p>I spent the next six months obsessively researching. I learned about <strong>316L stainless steel</strong> — surgical-grade, the same material used in medical implants because it doesn't react with skin, doesn't oxidise, doesn't tarnish.</p>
+
+    <p>I learned why most affordable jewellery fails: it's brass or zinc with a thin gold-plating that wears off within weeks. The "gold" you see is microns thick. No wonder my skin went green.</p>
+
+    <p>I found a manufacturer who specialised in 316L pieces. I sourced premium cubic zirconia that catches light the way real diamonds do. I designed a delicate anklet — the one I'd been searching for, the one nobody seemed to make.</p>
+
+    <p>I called the brand AMORA.</p>
+
+    <p>I teamed up with my best friend, who was at a similar crossroads in her life, and we built it together. Two women in our 40s and 50s, making jewellery for women like us.</p>
+
+    <div class="article-image">
+      <img src="./images/product-anklet-detail.jpg" alt="AMORA anklet product detail">
+    </div>
+
+    <h2>What we built</h2>
+
+    <p>The AMORA anklet — the original piece, the one this whole story is about — is the product I wish someone had handed me back on that birthday weekend.</p>
+
+    <p>It's made from <strong>316L surgical-grade stainless steel</strong>. It comes in silver and gold tone. The stones are hand-set premium cubic zirconia. It won't tarnish. Won't turn skin green. Won't break.</p>
+
+    <p>You can shower in it. Swim in it. Sleep in it. Wear it gardening. Take it to the gym. Six months in, it'll still look the way it did on day one.</p>
+
+    <p>It comes with a <strong>lifetime warranty</strong>, because we believe in what we've made.</p>
+
+    <p><strong>And it's A$39.99.</strong></p>
+
+    <p>Costs less than a meal out. Lasts longer than most things you'll ever buy.</p>
+
+    <div class="testimonial-block">
+      <p class="testimonial-block__heading">More from our community</p>
+
+      <div class="testimonial">
+        <div class="testimonial__stars">★ ★ ★ ★ ★</div>
+        <p class="testimonial__quote">"I have wider ankles and I always worry about chains being too tight. The adjustable length is genuinely generous — sits beautifully without digging in. I never thought I'd find an anklet that just works."</p>
+        <p class="testimonial__author">
+          <span>Karen D.</span>
+          <span class="hero__byline-dot"></span>
+          <span class="testimonial__verified">✓ VERIFIED</span>
+          <span class="hero__byline-dot"></span>
+          <span>Bristol, UK</span>
+        </p>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial__stars">★ ★ ★ ★ ★</div>
+        <p class="testimonial__quote">"I bought this for a holiday and assumed I'd save it for special days. Six weeks later I haven't taken it off — including sleeping. Showers, swimming, the school run, walking the dog in the rain."</p>
+        <p class="testimonial__author">
+          <span>Emma L.</span>
+          <span class="hero__byline-dot"></span>
+          <span class="testimonial__verified">✓ VERIFIED</span>
+          <span class="hero__byline-dot"></span>
+          <span>Yorkshire, UK</span>
+        </p>
+      </div>
+    </div>
+
+    <h2>Why I'm telling you this</h2>
+
+    <p>Because I think there are a lot of us.</p>
+
+    <p>Women in their 40s, 50s, 60s, who used to love getting dressed in the morning. Who used to put thought into the details. Who somewhere along the way got busy, got tired, got responsible — and stopped showing up for themselves.</p>
+
+    <p>I'm not saying an anklet will fix that. It won't.</p>
+
+    <p>But it might be a small nudge. The way Charlotte's was for me. Something to wear every day that reminds you that you're still here. That you still notice yourself. That you haven't disappeared.</p>
+
+    <p>If you've thrown an anklet in a hotel bin — this one's for you.</p>
+
+    <p>If you've stopped buying yourself jewellery because everything cheap fails and everything good sits in a drawer — this one's for you.</p>
+
+    <p>If you've been quietly invisible to yourself for a while now — <strong>this one is especially for you</strong>.</p>
+
+    <p>I hope you love it the way I do.</p>
+
+    <div class="signature">
+      <p class="signature__sign-off">— Jessica</p>
+      <p class="signature__name">Co-Founder, AMORA</p>
+    </div>
+
+  </article>
+
+  <section class="cta-section" id="cta">
+    <div class="cta-section__inner">
+      <p class="cta-section__eyebrow">The Anklet That Started Everything</p>
+      <h2 class="cta-section__heading">Made to be worn. Built to last.</h2>
+
+      <div class="cta-section__price">A$39.99</div>
+      <p class="cta-section__price-detail">Free Verona bracelet included · Worth A$29</p>
+
+      <a href="https://www.amorakeepsakes.com/products/amora-ankle-chain"
+         class="cta-button"
+         onclick="fbq('track', 'ViewContent', {content_name: 'Founder Lander CTA - Main'}); gtag('event', 'click_cta');">
+        Shop The Anklet
+      </a>
+
+      <div class="trust-signals">
+        <div class="trust-signal">Free Tracked Delivery</div>
+        <div class="trust-signal">Premium Gift Box</div>
+        <div class="trust-signal">Lifetime Warranty</div>
+        <div class="trust-signal">30-Day Returns</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="footer__logo">AMORA</p>
+    <p class="footer__tagline">Jewellery designed to be worn — every day, in every moment.</p>
+    <p class="footer__rating">
+      <span class="footer__rating-stars">★ ★ ★ ★ ★</span>
+      4.8 · Trusted by 1,000+ women
+    </p>
+  </footer>
+
+  <div class="sticky-cta" id="stickyCta">
+    <div class="sticky-cta__text">
+      AMORA Anklet
+      <div class="sticky-cta__price">A$39.99</div>
+    </div>
+    <a href="https://www.amorakeepsakes.com/products/amora-ankle-chain"
+       class="sticky-cta__button"
+       onclick="fbq('track', 'ViewContent', {content_name: 'Founder Lander CTA - Sticky'}); gtag('event', 'click_sticky_cta');">
+      Shop Now
+    </a>
+  </div>
+
+  <script>
+    (function() {
+      const sticky = document.getElementById('stickyCta');
+      const cta = document.getElementById('cta');
+      let ticking = false;
+      function checkScroll() {
+        const scrolled = window.scrollY;
+        const threshold = window.innerHeight * 0.5;
+        const ctaTop = cta.getBoundingClientRect().top + window.scrollY;
+        const ctaInView = window.scrollY + window.innerHeight > ctaTop;
+        if (scrolled > threshold && !ctaInView) {
+          sticky.classList.add('visible');
+        } else {
+          sticky.classList.remove('visible');
+        }
+        ticking = false;
+      }
+      window.addEventListener('scroll', function() {
+        if (!ticking) {
+          window.requestAnimationFrame(checkScroll);
+          ticking = true;
+        }
+      }, { passive: true });
+    })();
+
+    (function() {
+      const milestones = [25, 50, 75, 90];
+      const tracked = new Set();
+      function trackDepth() {
+        const scrollPercent = Math.round(
+          (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100
+        );
+        milestones.forEach(milestone => {
+          if (scrollPercent >= milestone && !tracked.has(milestone)) {
+            tracked.add(milestone);
+            if (typeof gtag === 'function') {
+              gtag('event', 'scroll_depth', { percent: milestone });
+            }
+            if (typeof fbq === 'function') {
+              fbq('trackCustom', 'ScrollDepth', { percent: milestone });
+            }
+          }
+        });
+      }
+      window.addEventListener('scroll', trackDepth, { passive: true });
+    })();
+  </script>
+
+</body>
+</html>
